@@ -1,5 +1,28 @@
 [
  {
+  "matchId": "b05112d8-0eff-4922-9c98-98c5f16b61bb",
+  "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
+  "mode": "competitive",
+  "startedAt": "2026-12-03T09:32:18.36Z",
+  "map": "Haven",
+  "season": "e11a6",
+  "agent": "Iso",
+  "side": "Red",
+  "roundsWon": 15,
+  "roundsLost": 13,
+  "won": true,
+  "kills": 34,
+  "deaths": 19,
+  "assists": 13,
+  "headshots": 24,
+  "bodyshots": 55,
+  "legshots": 0,
+  "damageMade": 6357,
+  "damageReceived": 4031,
+  "score": 9909,
+  "tier": 22
+ },
+ {
   "matchId": "3d0b49ef-92eb-425e-a1ba-26223246dcf6",
   "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
   "mode": "competitive",
