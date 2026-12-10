@@ -1,7 +1,7 @@
 {
   "actualizado": "2026-12-10",
   "torneos": [],
-  "riot_proximo_qualifier": "sin anunciar",
-  "notas": "Challengermode (script cm_tournaments.py): 4 torneos VALORANT, todos Europe/Brazil (descartados); feed Atom: torneos 5v5 sin region LATAM verificable (Wolfoxy=Brazil, ascent.gg=Europe, Wolvesden/otros sin region confirmada), descartados. Battlefy, Toornament, start.gg y X: solo web search, sin torneos LAN/LATAM abiertos encontrados; X no consultable. Riot: Open Qualifiers VCT 2027 empezaron en noviembre; Brazil qualifiers cerrados; fechas LAN no publicadas en fuentes revisadas. GC LATAM es solo femenino (excluido).",
-  "generadoEn": "2026-12-10T13:15:32.445Z"
+  "riot_proximo_qualifier": "sin anunciar (Kickoff 2027 LAN Qualifier 1 fue 5-8 nov 2026 y el Qualifier 2 ya pasó; Americas LCQ 17-18 dic 2026 solo para clasificados; fechas de qualifiers LAN para las Cups 2027 aún no publicadas, según web search)",
+  "notas": "21 búsquedas web en total: Riot/Premier/VCT 2027 (6: es+en), Community Gaming (1), ArenaGG (1), Challengermode (1), Battlefy (1), start.gg (1), Toornament (1), LAN/Colombia/México general (4: es+en), organizadores Colombia (Liga colombiana, Medellín, Bogotá, Fedecolde, universitario: 5). Fallos: script cm_tournaments.py devolvió 0 torneos porque la red bloquea www.challengermode.com (HTTP 403 del proxy). WebFetch falló (DNS ENOTFOUND, host fuera de la red permitida) para playvalorant.com, valorantesports.com, thespike.gg, communitygaming.io, arenagg.com, opengc.arenagg.com, publimetro.co (SuperligaFest 2026), competize.com (Torneo Valorant Universitario Mixto 5v5), xataka.com.co (Superdome Latam Bogotá) y levelup.com: no se pudieron verificar candidatos. X/Twitter no usado. En las búsquedas no apareció ningún torneo LAN/LATAM ni presencial en Medellín/Bogotá con inscripción abierta verificable; Premier 2027 sin fechas anunciadas; Game Changers excluido (solo femenino). Recomendado: permitir esos hosts en la red del entorno.",
+  "generadoEn": "2026-12-10T19:29:00.663Z"
 }
