@@ -1387,10 +1387,10 @@
     "elo": 2136
    },
    "65ec15a9-d6b8-5ff2-8159-115b4b10564b": {
-    "tier": 23,
-    "tierName": "Ascendant 3",
-    "rr": 87,
-    "elo": 2087
+    "tier": 24,
+    "tierName": "Immortal 1",
+    "rr": 10,
+    "elo": 2110
    },
    "25997071-9a45-52bb-95e0-652245a96ac6": {
     "tier": 22,
@@ -1414,7 +1414,7 @@
   "premier": {
    "points": 200,
    "division": 21,
-   "place": 60,
+   "place": 59,
    "conference": "LATAM_NORTH",
    "wins": 2,
    "losses": 0
