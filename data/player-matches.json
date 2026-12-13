@@ -1,5 +1,28 @@
 [
  {
+  "matchId": "a400455e-2ccf-44be-86b4-05430cb52aa6",
+  "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
+  "mode": "competitive",
+  "startedAt": "2026-12-12T09:40:13.118Z",
+  "map": "Summit",
+  "season": "e11a6",
+  "agent": "Iso",
+  "side": "Blue",
+  "roundsWon": 10,
+  "roundsLost": 13,
+  "won": false,
+  "kills": 23,
+  "deaths": 17,
+  "assists": 6,
+  "headshots": 22,
+  "bodyshots": 15,
+  "legshots": 1,
+  "damageMade": 4254,
+  "damageReceived": 3263,
+  "score": 6245,
+  "tier": 22
+ },
+ {
   "matchId": "fb6a2379-cfde-400f-8ca8-63522ecdf222",
   "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
   "mode": "competitive",
