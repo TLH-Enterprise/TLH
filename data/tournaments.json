@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-14",
   "torneos": [],
-  "riot_proximo_qualifier": "LATAM Opens 2027 (VCT Americas): inscripciones abren 17-dic-2026 en valorantesports.com y cierran 7 días antes del primer clasificatorio (~7-ene-2027). Clasificatoria abierta 1: 14-17 ene 2027; 2: 21-24 ene; 3: 28-31 ene. Requisitos: 17+ años, Ascendente+ en últimos 6 meses, residencia LATAM, Vanguard/Windows 11. Fuente: https://valorantesports.com/es-mx/news/introducing-na-opens-2027-your-path-to-vct-americas",
-  "notas": "Prueba con red ampliada. Riot: noticias leídas (Presentamos LATAM Opens 2027, Presentando VCT Americas 2027, Get Ready for VCT 2027 Open Qualifiers); inscripción LAN aún no abierta (abre 17-dic), por eso no va como torneo. Premier: solo como vía de invitación a Open Play-Ins, sin fechas 2027. Challengermode: script cm_tournaments.py devolvió 0 porque la red bloquea ap2.challengermode.com, assets1.challengermode.com y challenges.cloudflare.com; feed Atom OK: 23 torneos VALORANT, ninguno con región LATAM/LAN/NA verificable (Wolfoxy=Brasil, ascent.gg/ONESPIKE=Europa; Wolvesden, Sun Cup, Shadow Circuit, bearan, RIVALS, Simulacrum sin región; horarios europeos), descartados. ArenaGG: portada sin torneos VALORANT abiertos para hombres (Open Series GC es solo femenino). Community Gaming: sin respuesta (timeout). Competize: 403. Battlefy, start.gg, Toornament, organizadores Colombia (Medellín, Bogotá, Fedecolde, universitario) y México: 22 búsquedas web en total, sin torneos abiertos verificables. X no usado.",
-  "generadoEn": "2026-12-10T19:36:50.777Z"
+  "riot_proximo_qualifier": "sin anunciar",
+  "notas": "Challengermode (script OK): 4 torneos Valorant, todos descartados (Europa y Brasil). Battlefy, Toornament, start.gg y X: solo web search, sin torneos LATAM/LAN con inscripcion abierta encontrados (X sin acceso). Riot/VCT Americas 2027: clasificatorias abiertas de LATAM Norte aun sin fechas publicadas (Additional Info Coming Soon); Americas Last Chance Qualifier 17-18 dic 2026.",
+  "generadoEn": "2026-12-14T13:15:23.120Z"
 }
