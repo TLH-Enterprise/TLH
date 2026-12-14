@@ -1,5 +1,28 @@
 [
  {
+  "matchId": "16b2da83-9f59-4a92-8750-7e00244faa62",
+  "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
+  "mode": "competitive",
+  "startedAt": "2026-12-14T02:17:53.603Z",
+  "map": "Abyss",
+  "season": "e11a6",
+  "agent": "Reyna",
+  "side": "Red",
+  "roundsWon": 7,
+  "roundsLost": 13,
+  "won": false,
+  "kills": 8,
+  "deaths": 19,
+  "assists": 2,
+  "headshots": 7,
+  "bodyshots": 12,
+  "legshots": 2,
+  "damageMade": 1327,
+  "damageReceived": 3405,
+  "score": 2158,
+  "tier": 22
+ },
+ {
   "matchId": "e7c5e5bc-f51b-4344-bb36-11dbb3eb27c5",
   "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
   "mode": "competitive",
