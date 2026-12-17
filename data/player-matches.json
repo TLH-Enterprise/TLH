@@ -1,5 +1,28 @@
 [
  {
+  "matchId": "2a8fe2e1-3f7a-4a73-b6a9-47070d762ce1",
+  "puuid": "25997071-9a45-52bb-95e0-652245a96ac6",
+  "mode": "competitive",
+  "startedAt": "2026-12-17T14:26:25.617Z",
+  "map": "Lotus",
+  "season": "e11a6",
+  "agent": "Fade",
+  "side": "Red",
+  "roundsWon": 5,
+  "roundsLost": 13,
+  "won": false,
+  "kills": 17,
+  "deaths": 14,
+  "assists": 3,
+  "headshots": 17,
+  "bodyshots": 24,
+  "legshots": 2,
+  "damageMade": 2930,
+  "damageReceived": 2264,
+  "score": 4806,
+  "tier": 22
+ },
+ {
   "matchId": "fa4794aa-ae98-431f-9bf4-de997cc08a9c",
   "puuid": "1693c1eb-22d0-5aa8-a972-7d01b5e45d43",
   "mode": "competitive",
