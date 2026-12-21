@@ -1865,10 +1865,10 @@
   "date": "2026-12-21",
   "players": {
    "33061b1f-7843-528a-a83c-cdd909de674d": {
-    "tier": 25,
-    "tierName": "Immortal 2",
-    "rr": 91,
-    "elo": 2191
+    "tier": 24,
+    "tierName": "Immortal 1",
+    "rr": 51,
+    "elo": 2151
    },
    "ab7191eb-25fd-5639-b895-e5cf2257621e": {
     "tier": 24,
